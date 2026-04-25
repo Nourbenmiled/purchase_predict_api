@@ -1,0 +1,8 @@
+.env
+conf/key.json
+mlruns/
+mlartifacts/
+mlflow.db
+__pycache__/
+*.pyc
+venv/
